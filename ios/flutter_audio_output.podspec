@@ -1,11 +1,11 @@
 Pod::Spec.new do |s|
-  s.name             = 'flutter_audio_output'
+  s.name             = 'flutter_audio_output_plus'
   s.version          = '0.0.3'
   s.summary          = 'A Flutter plugin for managing audio output routing.'
   s.description      = <<-DESC
 A Flutter plugin that allows you to manage audio output routing, including switching between speaker, receiver, headphones, and Bluetooth devices.
                        DESC
-  s.homepage         = 'https://github.com/itsmurphy/flutter_audio_output'
+  s.homepage         = 'https://github.com/itsmurphy/flutter_audio_output_plus'
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'itsmurphy' => 'email@example.com' }
   s.source           = { :path => '.' }

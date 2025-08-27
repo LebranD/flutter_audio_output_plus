@@ -7,7 +7,7 @@
 
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:flutter_audio_output_example/main.dart';
+import 'package:flutter_audio_output_plus_example/main.dart';
 
 void main() {
   testWidgets('Verify App launches correctly', (WidgetTester tester) async {

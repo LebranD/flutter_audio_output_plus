@@ -28,7 +28,7 @@ if (flutterVersionName == null) {
 }
 
 android {
-    namespace 'com.itsmurphy.flutter_audio_output_example'
+    namespace 'com.itsmurphy.flutter_audio_output_plus_example'
     compileSdk 35
     ndkVersion "27.0.12077973"
 
@@ -43,7 +43,7 @@ android {
 
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
-        applicationId "com.itsmurphy.flutter_audio_output_example"
+        applicationId "com.itsmurphy.flutter_audio_output_plus_example"
         // You can update the following values to match your application needs. 
         // For more information, see: https://docs.flutter.dev/deployment/android#reviewing-the-build-configuration.
         minSdk 23

@@ -1,9 +1,9 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.itsmurphy.flutter_audio_output_example">
+    package="com.itsmurphy.flutter_audio_output_plus_example">
     <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
     <uses-permission android:name="android.permission.RECORD_AUDIO"/>
    <application
-        android:label="flutter_audio_output_example"
+        android:label="flutter_audio_output_plus_example"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

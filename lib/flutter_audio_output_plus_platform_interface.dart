@@ -1,8 +1,8 @@
 import 'package:plugin_platform_interface/plugin_platform_interface.dart';
 
-import 'flutter_audio_output_method_channel.dart';
+import 'flutter_audio_output_plus_method_channel.dart';
 
-/// The interface that implementations of flutter_audio_output must implement.
+/// The interface that implementations of flutter_audio_output_plus must implement.
 ///
 /// Platform implementations should extend this class rather than implement it
 /// as `FlutterAudioOutput` does not consider newly added methods to be breaking

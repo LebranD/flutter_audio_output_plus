@@ -1,6 +1,6 @@
 import 'dart:async';
 import 'package:flutter/services.dart';
-import 'flutter_audio_output_platform_interface.dart';
+import 'flutter_audio_output_plus_platform_interface.dart';
 
 /// Enum representing different audio port types
 enum AudioPort {
@@ -56,7 +56,7 @@ class AudioInput {
 
 /// Main class for Flutter Audio Output plugin
 class FlutterAudioOutput {
-  static const MethodChannel _channel = MethodChannel('flutter_audio_output');
+  static const MethodChannel _channel = MethodChannel('flutter_audio_output_plus');
   static void Function()? _onInputChanged;
 
   /// Gets the platform version

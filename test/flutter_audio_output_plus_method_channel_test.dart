@@ -1,10 +1,10 @@
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:flutter_audio_output/flutter_audio_output_method_channel.dart';
+import 'package:flutter_audio_output_plus/flutter_audio_output_plus_method_channel.dart';
 
 void main() {
   MethodChannelFlutterAudioOutput platform = MethodChannelFlutterAudioOutput();
-  const MethodChannel channel = MethodChannel('flutter_audio_output');
+  const MethodChannel channel = MethodChannel('flutter_audio_output_plus');
 
   TestWidgetsFlutterBinding.ensureInitialized();
 

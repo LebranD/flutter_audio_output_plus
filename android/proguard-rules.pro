@@ -1,7 +1,7 @@
 # Flutter Audio Output Plugin ProGuard Rules
 
 # Keep all Flutter Audio Output classes
--keep class com.itsmurphy.flutter_audio_output.** { *; }
+-keep class com.itsmurphy.flutter_audio_output_plus.** { *; }
 
 # Keep AudioManager related classes
 -keep class android.media.AudioManager { *; }

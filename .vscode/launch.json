@@ -5,18 +5,18 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "flutter_audio_output-main",
+            "name": "flutter_audio_output_plus-main",
             "request": "launch",
             "type": "dart"
         },
         {
-            "name": "flutter_audio_output-main (profile mode)",
+            "name": "flutter_audio_output_plus-main (profile mode)",
             "request": "launch",
             "type": "dart",
             "flutterMode": "profile"
         },
         {
-            "name": "flutter_audio_output-main (release mode)",
+            "name": "flutter_audio_output_plus-main (release mode)",
             "request": "launch",
             "type": "dart",
             "flutterMode": "release"

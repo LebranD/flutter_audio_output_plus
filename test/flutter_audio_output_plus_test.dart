@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:flutter_audio_output/flutter_audio_output.dart';
-import 'package:flutter_audio_output/flutter_audio_output_platform_interface.dart';
-import 'package:flutter_audio_output/flutter_audio_output_method_channel.dart';
+import 'package:flutter_audio_output_plus/flutter_audio_output_plus.dart';
+import 'package:flutter_audio_output_plus/flutter_audio_output_plus_platform_interface.dart';
+import 'package:flutter_audio_output_plus/flutter_audio_output_plus_method_channel.dart';
 import 'package:plugin_platform_interface/plugin_platform_interface.dart';
 
 class MockFlutterAudioOutputPlatform

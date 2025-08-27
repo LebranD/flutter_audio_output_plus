@@ -9,7 +9,7 @@
 -keep class io.flutter.plugins.** { *; }
 
 # Keep Flutter Audio Output Plugin classes
--keep class com.itsmurphy.flutter_audio_output.** { *; }
+-keep class com.itsmurphy.flutter_audio_output_plus.** { *; }
 
 # Keep AudioManager related classes
 -keep class android.media.AudioManager { *; }

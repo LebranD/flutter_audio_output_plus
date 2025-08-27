@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
-import 'package:flutter_audio_output/flutter_audio_output.dart';
+import 'package:flutter_audio_output_plus/flutter_audio_output_plus.dart';
 
-import 'package:flutter_audio_output_example/main.dart' as app;
+import 'package:flutter_audio_output_plus_example/main.dart' as app;
 
 void main() {
   IntegrationTestWidgetsFlutterBinding.ensureInitialized();

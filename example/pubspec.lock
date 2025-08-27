@@ -102,13 +102,13 @@ packages:
     description: flutter
     source: sdk
     version: "0.0.0"
-  flutter_audio_output:
+  flutter_audio_output_plus:
     dependency: "direct main"
     description:
       path: ".."
       relative: true
     source: path
-    version: "0.0.4"
+    version: "1.0.0"
   flutter_driver:
     dependency: transitive
     description: flutter

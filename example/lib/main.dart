@@ -1,7 +1,7 @@
 import 'dart:typed_data';
 
 import 'package:flutter/material.dart';
-import 'package:flutter_audio_output/flutter_audio_output.dart';
+import 'package:flutter_audio_output_plus/flutter_audio_output_plus.dart';
 import 'dart:async';
 import 'package:just_audio/just_audio.dart';
 import 'package:record/record.dart';

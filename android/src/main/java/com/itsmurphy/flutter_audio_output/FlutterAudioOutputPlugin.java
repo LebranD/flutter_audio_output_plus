@@ -1,4 +1,4 @@
-package com.itsmurphy.flutter_audio_output;
+package com.itsmurphy.flutter_audio_output_plus;
 
 import androidx.annotation.NonNull;
 import android.content.Intent;
@@ -35,7 +35,7 @@ public class FlutterAudioOutputPlugin implements FlutterPlugin, MethodCallHandle
 
   @Override
   public void onAttachedToEngine(@NonNull FlutterPluginBinding flutterPluginBinding) {
-    channel = new MethodChannel(flutterPluginBinding.getFlutterEngine().getDartExecutor(), "flutter_audio_output");
+    channel = new MethodChannel(flutterPluginBinding.getFlutterEngine().getDartExecutor(), "flutter_audio_output_plus");
     channel.setMethodCallHandler(this);
     context = flutterPluginBinding.getApplicationContext();
     audioManager = (AudioManager) context.getSystemService(Context.AUDIO_SERVICE);

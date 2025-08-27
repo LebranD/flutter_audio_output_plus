@@ -1,6 +1,6 @@
-# flutter_audio_output
+# flutter_audio_output_plus
 
-[![pub package](https://img.shields.io/pub/v/flutter_audio_output.svg)](https://pub.dev/packages/flutter_audio_output)
+[![pub package](https://img.shields.io/pub/v/flutter_audio_output_plus.svg)](https://pub.dev/packages/flutter_audio_output_plus)
 [![Flutter](https://img.shields.io/badge/Flutter-3.0%2B-blue.svg)](https://flutter.dev/)
 [![Android](https://img.shields.io/badge/Android-21%2B-green.svg)](https://developer.android.com/)
 [![iOS](https://img.shields.io/badge/iOS-12.0%2B-blue.svg)](https://developer.apple.com/ios/)
@@ -29,7 +29,7 @@ Add this to your package's `pubspec.yaml` file:
 
 ```yaml
 dependencies:
-    flutter_audio_output: ^0.0.3
+    flutter_audio_output_plus: ^0.0.3
 ```
 
 ## Usage
@@ -37,7 +37,7 @@ dependencies:
 ### Basic Usage
 
 ```dart
-import 'package:flutter_audio_output/flutter_audio_output.dart';
+import 'package:flutter_audio_output_plus/flutter_audio_output_plus.dart';
 
 // Get current audio output
 final currentOutput = await FlutterAudioOutput.getCurrentOutput();

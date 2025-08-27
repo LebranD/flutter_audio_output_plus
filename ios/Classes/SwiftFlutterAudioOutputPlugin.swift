@@ -7,7 +7,7 @@ public class SwiftFlutterAudioOutputPlugin: NSObject, FlutterPlugin {
 
   public static func register(with registrar: FlutterPluginRegistrar) {
     let channel = FlutterMethodChannel(
-      name: "flutter_audio_output", binaryMessenger: registrar.messenger())
+      name: "flutter_audio_output_plus", binaryMessenger: registrar.messenger())
     let instance = SwiftFlutterAudioOutputPlugin()
     registrar.addMethodCallDelegate(instance, channel: channel)
     instance.channel = channel
