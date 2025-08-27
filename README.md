@@ -29,7 +29,7 @@ Add this to your package's `pubspec.yaml` file:
 
 ```yaml
 dependencies:
-    flutter_audio_output_plus: ^0.0.3
+    flutter_audio_output_plus: ^2.0.0
 ```
 
 ## Usage
