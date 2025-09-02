@@ -5,7 +5,7 @@ Pod::Spec.new do |s|
   s.description      = <<-DESC
 A Flutter plugin that allows you to manage audio output routing, including switching between speaker, receiver, headphones, and Bluetooth devices.
                        DESC
-  s.homepage         = 'https://github.com/itsmurphy/flutter_audio_output_plus'
+  s.homepage         = 'https://github.com/LebranD/flutter_audio_output_plus'
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'itsmurphy' => 'email@example.com' }
   s.source           = { :path => '.' }
